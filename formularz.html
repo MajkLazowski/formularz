@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            background-color: white;
+            border: 2px solid black;
+        }
+        th, td{
+            border: 1px solid black;
+        }
+        th{
+            background-color: lemonchiffon;
+            color: red;
+        }
+        td{
+            background-color: aqua;
+        }
+        button{
+            align-content: center;
+        }
+        #but{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table>
+            <tr>
+                <th colspan="2">Formularz Rejestracyjny</th>
+            </tr>
+            <tr>
+                <td><label for="imie">Podaj Imię</label></td><td><input type="text" id="imie" name="imie"></td>
+            </tr>
+            <tr>
+                <td><label for="haslo">Podaj Hasło</label></td><td><input type="text" id="haslo" name="haslo"></td>
+            </tr>
+            <tr>
+                <td><label for="adres">Podaj Adres</label></td><td><input type="text" id="adres" name="adres"></td>
+            </tr>
+            <tr>
+                <td><label for="kategoria">Wybierz kategorie</label></td><td><input type="checkbox" name="kategoria" value="F1">F1<br><input type="checkbox" name="kategoria" value="wec">WEC<br><input type="checkbox" name="kategoria" value="wrc">WRC<br><input type="checkbox" name="kategoria" value="motogp">MotoGP<br><input type="checkbox" name="kategoria" value="gt3">GT3</td>
+            </tr>
+            <tr>
+                <td><label for="plec">Wybierz Płeć</label></td><td><input type="radio" name="plec" value="men">Mężczyzna<input type="radio" name="plec" value="women">Kobieta</td>
+            </tr>
+            <tr>
+                <td><label for="wiek">Podaj swój wiek</label></td><td><select name="wiek" id="wiek"><option value="18">18</option><option value="19">19</option><option value="20">20</option><option value="21">21</option><option value="22">22</option><option value="23">23</option><option value="24">24</option><option value="25">25</option></select></td>
+            </tr>
+            <tr>
+                <td><label for="zdjecie">Wybierz Zdjęcie</label></td><td><input type="file" name="zdjęcie"></td>
+            </tr>
+            <tr id="but">
+                <td colspan="2"><button name="klinkij" id="kliknij" value="Kliknij Mnie">Kliknij Mnie</button><button name="reset" id="reset" value="Resetuj">Resetuj</button><button name="wyslij" id="wyslij" value="Prześlij">Prześlij</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
